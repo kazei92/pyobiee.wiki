@@ -2,7 +2,7 @@
 
 _Sending SQL queries to OBIEE for execution, then parsing the XML result._
 
-input:
+**input:**
 executeSQLquery(wsdl='url', username='youruser', password='yourpassword', query='queryString', executionoptions={})
 * wsdl: string, url of wsdl; ex.
 * username: string
@@ -10,4 +10,4 @@ executeSQLquery(wsdl='url', username='youruser', password='yourpassword', query=
 * query: string
 * executionoptions: dict
 
-output:
+**output:**
