@@ -1,4 +1,4 @@
-### executeSQLquery(params)
+### pyobiee.executeSQLquery
 
 description
 
