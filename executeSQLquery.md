@@ -1,4 +1,4 @@
-### pyobiee.executeSQLquery
+### pyobiee.executeSQLquery (in process)
 
 _Sending SQL queries to OBIEE for execution, then parsing the XML result._
 
