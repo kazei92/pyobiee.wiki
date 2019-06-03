@@ -1,5 +1,7 @@
 ### pyobiee.executeSQLquery
 
-description
+Sending SQL queries to OBIEE for execution, then parsing the XML result.
 
-executeSQLquery(params)
+executeSQLquery(input)
+
+output:
