@@ -11,3 +11,4 @@ executeSQLquery(wsdl, username, password, query, executionoptions)
 * executionoptions: dict object;
 
 **output:**
+date in Pandas DataFrame format
