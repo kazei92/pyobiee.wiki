@@ -1,6 +1,6 @@
 ### pyobiee.executeSQLquery (in process)
 
-_Sending SQL queries to OBIEE for execution, then parsing the XML result._
+_Sending SQL queries to OBIEE for execution, returns data as a Pandas DataFrame object
 
 **input:**
 executeSQLquery(wsdl, username, password, query, executionoptions)
