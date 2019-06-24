@@ -2,7 +2,7 @@
 
 
 How-To:
-* Download a report from OBIEE
+* [Download a report data from OBIEE](https://github.com/kazei92/pyobiee/wiki/HOWTO_downloadReport)
 * Execute a SQL query
 * Pass data to Power BI Desktop
 
