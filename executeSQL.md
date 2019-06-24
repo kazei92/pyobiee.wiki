@@ -8,7 +8,10 @@ executeSQLquery(wsdl, username, password, query, executionOptions)
 * username: string; ex. 'username'
 * password: string; ex. 'password'
 * query: string; 'SELECT * FROM dbo.SubjectArea.DataColumn'
-* executionOptions: dict object;
+* executionOptions: dict object; ex. {"async" : True, "maxRowsPerPage" : 10000, "refresh" : False, "presentationInfo" : True}, where 
+"async" - boolean. If True, then asynchronous query execution is enabled. If set to False, then asynchronous query execution is disabled.
+
+[Oracle Docs](https://docs.oracle.com/cd/E28280_01/bi.1111/e16364/structures.htm#BIEIT179)
 
 **output:**
 data in Pandas DataFrame format
