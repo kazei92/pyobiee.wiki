@@ -6,8 +6,8 @@ Sends SQL queries to OBIEE for execution, returns data as a Pandas DataFrame obj
 **input:**
 executeSQLquery(wsdl, username, password, query, executionOptions)
 * wsdl: _string_, url of wsdl; example: 'http://host:port/analytics-ws/saw.dll/wsdl/v12'
-* username: _string_; example: 'username'
-* password: _string_; example: 'password'
+* username: _string_; example: 'IvanIvanovich'
+* password: _string_; example: '28QSAfsqs'
 * query: _string_; example: 'SELECT * FROM dbo.SubjectArea.DataColumn'
 * executionOptions: _dict object_;\
 example: _{"async" : True, "maxRowsPerPage" : 10000, "refresh" : False, "presentationInfo" : True}_
