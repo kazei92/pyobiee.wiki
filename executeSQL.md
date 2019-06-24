@@ -5,15 +5,16 @@ Sends SQL queries to OBIEE for execution, returns data as a Pandas DataFrame obj
 
 **input:**
 executeSQLquery(wsdl, username, password, query, executionOptions)
-* wsdl: _string_, url of wsdl; ex. 'http://host:port/analytics-ws/saw.dll/wsdl/v12'
-* username: _string_; ex. 'username'
-* password: _string_; ex. 'password'
-* query: _string_; 'SELECT * FROM dbo.SubjectArea.DataColumn'
+* wsdl: _string_, url of wsdl; example: 'http://host:port/analytics-ws/saw.dll/wsdl/v12'
+* username: _string_; example: 'username'
+* password: _string_; example: 'password'
+* query: _string_; example: 'SELECT * FROM dbo.SubjectArea.DataColumn'
 * executionOptions: _dict object_;\
-ex. _{"async" : True, "maxRowsPerPage" : 10000, "refresh" : False, "presentationInfo" : True}_, where\
-"async" : _boolean_, (If True, then asynchronous query execution is enabled, if False, then asynchronous query execution is disabled)\
+example: _{"async" : True, "maxRowsPerPage" : 10000, "refresh" : False, "presentationInfo" : True}_
+where\
+_"async" : _boolean_, (If True, then asynchronous query execution is enabled, if False, then asynchronous query execution is disabled)\
 "maxRowsPerPage" : _int_, (the maximum number of rows to be returned)\
-"refresh" : _boolean_, (If True, then the server re-submits the query to refresh the data. IF False, then the OBIEE uses data in the cache)\
+"refresh" : _boolean_, (If True, then the server re-submits the query to refresh the data. IF False, then the OBIEE uses data in the cache)_\
 
 [Oracle Docs](https://docs.oracle.com/cd/E28280_01/bi.1111/e16364/structures.htm#BIEIT179)
 
