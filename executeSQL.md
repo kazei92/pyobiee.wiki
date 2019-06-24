@@ -15,9 +15,7 @@ example: _{"async" : True, "maxRowsPerPage" : 10000, "refresh" : False, "present
 where:\
 "async" : _boolean_, (If True, then asynchronous query execution is enabled, if False, then asynchronous query execution is disabled)\
 "maxRowsPerPage" : _int_, (the maximum number of rows to be returned)\
-"refresh" : _boolean_, (If True, then the server re-submits the query to refresh the data. IF False, then the OBIEE uses data in the cache)\
-
-[Oracle Docs](https://docs.oracle.com/cd/E28280_01/bi.1111/e16364/structures.htm#BIEIT179)
+"refresh" : _boolean_, (If True, then the server re-submits the query to refresh the data. IF False, then the OBIEE uses data in the cache) [more info in Oracle Docs](https://docs.oracle.com/cd/E28280_01/bi.1111/e16364/structures.htm#BIEIT179)
 
 **output:**
 data in Pandas DataFrame format
