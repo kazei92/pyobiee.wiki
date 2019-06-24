@@ -8,6 +8,6 @@ How-To:
 * Pass data to Power BI Desktop
 
 Docs:
-* [executeSQLquery()](https://github.com/kazei92/pyobiee/wiki/executeSQLquery)
-* executeXMLquery(), change name after to downloadReport()
+* [executeSQL()](https://github.com/kazei92/pyobiee/wiki/executeSQLquery)
+* downloadReport()
 * executeSQLmulti()
