@@ -4,7 +4,6 @@
 How-To:
 * Download a report from OBIEE
 * Execute a SQL query
-* Execute multiple SQL queries in one session
 * Pass data to Power BI Desktop
 
 Docs:
