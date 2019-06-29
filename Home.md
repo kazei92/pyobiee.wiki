@@ -8,4 +8,4 @@ How-To:
 
 Docs:
 * [executeSQL()](https://github.com/kazei92/pyobiee/wiki/executeSQL)
-* downloadReport()
+* [downloadReport()](https://github.com/kazei92/pyobiee/wiki/downloadReport)
