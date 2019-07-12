@@ -2,7 +2,7 @@
 
 
 How-To:<br>
-[Guide how to use the script](https://github.com/kazei92/pyobiee/wiki/HOWTO_downloadReport)
+[Guide how to use the script](https://www.linkedin.com/pulse/extracting-data-from-obiee-using-python-power-bi-timur-kazyev)
 
 
 Docs:
