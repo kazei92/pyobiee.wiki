@@ -2,7 +2,7 @@
 
 
 How-To:<br>
-[Download a report data from OBIEE](https://github.com/kazei92/pyobiee/wiki/HOWTO_downloadReport)
+[Guide how to use the script](https://github.com/kazei92/pyobiee/wiki/HOWTO_downloadReport)
 
 
 Docs:
