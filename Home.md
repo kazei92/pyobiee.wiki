@@ -1,7 +1,8 @@
 # Welcome to the pyobiee wiki! (in process)
 
 
-[How-To Download a report data from OBIEE](https://github.com/kazei92/pyobiee/wiki/HOWTO_downloadReport)
+How-To:
+[Download a report data from OBIEE](https://github.com/kazei92/pyobiee/wiki/HOWTO_downloadReport)
 
 
 Docs:
