@@ -1,4 +1,4 @@
-### pyobiee.executeSQL (in process)
+### pyobiee.executeSQL
 
 Sends SQL queries to OBIEE for execution, returns data as a Pandas DataFrame object
 ***
