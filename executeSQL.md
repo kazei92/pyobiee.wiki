@@ -4,7 +4,7 @@ Sends SQL queries to OBIEE for execution, returns data as a Pandas DataFrame obj
 ***
 
 **input:**
-executeSQLquery(wsdl, username, password, query, executionOptions)
+executeSQL(wsdl, username, password, query, executionOptions)
 * wsdl: _string_, url of wsdl; example: 'http://host:port/analytics-ws/saw.dll/wsdl/v12'
 * username: _string_; example: 'IvanIvanovich'
 * password: _string_; example: '28QSAfsqs'
