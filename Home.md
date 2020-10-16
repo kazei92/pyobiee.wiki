@@ -8,6 +8,7 @@ which returns a pandas dataframe.
 There are two services [wrapped](https://github.com/kazei92/pyobiee/blob/master/pyobiee/classes.py):<br>
 * SAWSessionService
 * XMLViewService
+<br>
 One can use them in order to develop its own functions.
 
 Docs:
