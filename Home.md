@@ -2,7 +2,7 @@
 
 How-To:<br>
 The main function is 
-`dataframe = pyobiee.get_data(*arg)` 
+`pyobiee.get_data(*arg)` 
 which returns a pandas dataframe.
 
 Docs:
