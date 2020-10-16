@@ -1,8 +1,7 @@
 # Welcome to the pyobiee wiki! (in process)
 
-
 How-To:<br>
-[Guide how to use the script](https://www.linkedin.com/pulse/extracting-data-from-obiee-using-python-power-bi-timur-kazyev)
+The main function is pyobiee.get_data(*arg), which returns a pandas dataframe.
 
 
 Docs:
