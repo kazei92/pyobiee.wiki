@@ -6,5 +6,4 @@ The main function is
 which returns a pandas dataframe.
 
 Docs:
-* [executeSQL()](https://github.com/kazei92/pyobiee/wiki/executeSQL)
-* [downloadReport()](https://github.com/kazei92/pyobiee/wiki/downloadReport)
+* [get_data()](https://github.com/kazei92/pyobiee/wiki/get_data)
