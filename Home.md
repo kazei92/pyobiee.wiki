@@ -6,8 +6,8 @@ The main function is
 which returns a pandas dataframe.
 
 There are two services [wrapped](https://github.com/kazei92/pyobiee/blob/master/pyobiee/classes.py):<br>
-* SAWSessionService
-* XMLViewService<br>
+* SAWSessionService [link](https://docs.oracle.com/cd/E21764_01/bi.1111/e16364/methods.htm#BIEIT240) - authentication service
+* XMLViewService<br> [link]()
 
 One can use them in order to develop its own functions.
 
