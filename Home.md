@@ -10,7 +10,7 @@ I have [wrapped](https://github.com/kazei92/pyobiee/blob/master/pyobiee/classes.
 
 # API
 ## Classes:
-1. [pyobiee.SAWSessionService](), <br> 
+1. [pyobiee.SAWSessionService](https://github.com/kazei92/pyobiee/wiki/SAWSessionService), <br> 
 methods: logon, logoff, get_current_user, get_session_environment, get_session_variable, impersonate, keep_alive, bind
 2. [pyobiee.XMLViewService](), <br> 
 
